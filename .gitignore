@@ -1,0 +1,21 @@
+# Evidence bundles — never commit these (contain personal data)
+EVIDENCE_*/
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Keys / secrets
+*.env
+.anthropic_key
